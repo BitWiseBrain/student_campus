@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+node_modules/
+dist/
+.DS_Store
+bin/
+project_1st_year/Voxbot/New/
